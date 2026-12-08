@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alt589401-ship-it.github.io/dr-salim-dental-clinic/sitemap.xml
